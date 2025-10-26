@@ -4,6 +4,7 @@ import { AppProvider } from '@/context/app-context';
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
+import WhatsappButton from '@/components/shared/whatsapp-button';
 
 export const metadata: Metadata = {
   title: 'Stanza React',
@@ -29,6 +30,7 @@ export default function RootLayout({
             <main className="flex-grow">{children}</main>
             <Footer />
           </div>
+          <WhatsappButton />
           <Toaster />
         </AppProvider>
       </body>
