@@ -1,27 +1,15 @@
 "use client";
 
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo } from 'react';
 import { useRouter } from 'next/navigation';
 import { useDebounce } from 'use-debounce';
-import { ChevronsUpDown, Search, MapPin, Building2, BedDouble, Home } from 'lucide-react';
+import { Search, MapPin, Building2 } from 'lucide-react';
 import { useApp } from '@/hooks/use-app';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { Property, City, PropertyType } from '@/lib/types';
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu';
+import { Property, City } from '@/lib/types';
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@/components/ui/command';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
-
-const propertyTypes = [
-  { value: 'HOUSING', label: 'Housing', icon: <Home className="mr-2 h-4 w-4" /> },
-  { value: 'COLIVING', label: 'Co-living', icon: <Building2 className="mr-2 h-4 w-4" /> },
-  { value: 'APARTMENT', label: 'Apartment', icon: <BedDouble className="mr-2 h-4 w-4" /> },
-];
 
 export default function SearchBox() {
   const { cities, properties, search, setSearch } = useApp();
@@ -30,8 +18,6 @@ export default function SearchBox() {
   const [query, setQuery] = useState('');
   const [debouncedQuery] = useDebounce(query, 500);
   const [isPopoverOpen, setIsPopoverOpen] = useState(false);
-
-  const [selectedType, setSelectedType] = useState<PropertyType | null>(search.propertyType);
   
   const suggestions = useMemo(() => {
     if (!debouncedQuery) return { cities: [], properties: [] };
@@ -57,37 +43,14 @@ export default function SearchBox() {
   const handleSearch = () => {
     if (search.selectedCity) {
       localStorage.setItem('selectedCity', JSON.stringify(search.selectedCity));
-      if (selectedType) {
-        localStorage.setItem('propertyType', selectedType);
-      } else {
-        localStorage.removeItem('propertyType');
-      }
-      router.push(`/list?city=${search.selectedCity.id}${selectedType ? `&type=${selectedType}` : ''}`);
+      router.push(`/list?city=${search.selectedCity.id}`);
     }
   };
 
-  const selectedTypeName = propertyTypes.find(p => p.value === selectedType)?.label || 'Property Type';
-
   return (
-    <div className="rounded-lg bg-card p-4 shadow-lg">
+    <div className="rounded-lg bg-card p-4 shadow-lg border">
+        <p className="text-sm font-medium mb-2">Find in and around...</p>
       <div className="flex flex-col gap-4 md:flex-row md:items-center">
-        <DropdownMenu>
-          <DropdownMenuTrigger asChild>
-            <Button variant="outline" className="flex-shrink-0 justify-between md:w-[200px]">
-              {selectedTypeName}
-              <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
-            </Button>
-          </DropdownMenuTrigger>
-          <DropdownMenuContent className="w-[200px]">
-            {propertyTypes.map(type => (
-              <DropdownMenuItem key={type.value} onSelect={() => setSelectedType(type.value as PropertyType)}>
-                {type.icon}
-                {type.label}
-              </DropdownMenuItem>
-            ))}
-          </DropdownMenuContent>
-        </DropdownMenu>
-
         <div className="relative w-full">
           <Popover open={isPopoverOpen} onOpenChange={setIsPopoverOpen}>
             <PopoverTrigger asChild>
@@ -95,7 +58,7 @@ export default function SearchBox() {
                 <MapPin className="absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
                 <Input
                   type="text"
-                  placeholder="Search for a city or residence..."
+                  placeholder="Search your location"
                   className="pl-10 text-base"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
