@@ -40,10 +40,11 @@ export const AppProvider = ({ children }: { children: ReactNode }) => {
   const [error, setError] = useState<string | null>(null);
   const [user, setUser] = useState<User | null>(null);
   const [wishlist, setWishlist] = useState<Property[]>([]);
+  const kottayamCity: City = { id: '623de22b-232a-4a25-8608-f2b7f0842004', name: 'Kottayam' };
   const [search, setSearch] = useState<SearchState>({
-    selectedCity: null,
+    selectedCity: kottayamCity,
     propertyType: null,
-    query: '',
+    query: 'Kottayam',
   });
   const [isAuthModalOpen, setAuthModalOpen] = useState(false);
   const { toast } = useToast();
@@ -58,7 +59,9 @@ export const AppProvider = ({ children }: { children: ReactNode }) => {
         }
         const data = await response.json();
         setCities(data.data.all_cities);
-        setProperties(data.data.properties);
+        // Filter properties for Kottayam only
+        const kottayamProperties = data.data.properties.filter((p: Property) => p.cityName === 'Kottayam');
+        setProperties(kottayamProperties);
         setError(null);
       } catch (err: any) {
         setError(err.message);
@@ -85,13 +88,10 @@ export const AppProvider = ({ children }: { children: ReactNode }) => {
       setWishlist(storedWishlist);
     }
     
-    const storedCity = safeJSONParse<City>(localStorage.getItem('selectedCity'));
-    const storedType = localStorage.getItem('propertyType') as PropertyType | null;
-
+    localStorage.setItem('selectedCity', JSON.stringify(kottayamCity));
     setSearch(prev => ({
       ...prev,
-      selectedCity: storedCity,
-      propertyType: storedType,
+      selectedCity: kottayamCity,
     }))
 
   }, []);

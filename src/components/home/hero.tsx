@@ -42,10 +42,10 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white px-4">
         <h1 className="font-headline text-4xl font-bold leading-tight tracking-tighter md:text-6xl">
-          Life at a professionally managed accommodation awaits you
+          Your Ideal Stay in Kottayam Awaits
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-white/90">
-          Move in without having to pay a fortune.
+          Comfortable and affordable living for students and professionals.
         </p>
         <div className="mt-8 w-full max-w-lg">
           <SearchBox />

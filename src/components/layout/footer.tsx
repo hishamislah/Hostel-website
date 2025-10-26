@@ -7,13 +7,13 @@ export default function Footer() {
       <div className="container mx-auto px-4 py-8 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           <div>
-            <h3 className="font-headline text-lg font-semibold">Stanza React</h3>
-            <p className="mt-2 text-sm text-muted-foreground">Your second home.</p>
+            <h3 className="font-headline text-lg font-semibold">Palace Boys Hostel</h3>
+            <p className="mt-2 text-sm text-muted-foreground">Your second home in Kottayam.</p>
           </div>
           <div>
             <h4 className="font-semibold">Quick Links</h4>
             <ul className="mt-2 space-y-1">
-              <li><Link href="/list" className="text-sm hover:underline">Residences</Link></li>
+              <li><Link href="/list" className="text-sm hover:underline">Rooms</Link></li>
               <li><Link href="/how-it-works" className="text-sm hover:underline">How it Works</Link></li>
               <li><Link href="/wishlist" className="text-sm hover:underline">Wishlist</Link></li>
             </ul>
@@ -38,7 +38,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-4 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Stanza React. A clone of Stanza Living. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Palace Boys Hostel. All rights reserved.</p>
         </div>
       </div>
     </footer>

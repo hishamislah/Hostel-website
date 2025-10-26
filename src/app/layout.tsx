@@ -7,8 +7,8 @@ import { Toaster } from '@/components/ui/toaster';
 import WhatsappButton from '@/components/shared/whatsapp-button';
 
 export const metadata: Metadata = {
-  title: 'Stanza React',
-  description: 'A React clone of Stanza Living',
+  title: 'Palace Boys Hostel - Kottayam',
+  description: 'Your ideal stay in Kottayam. Comfortable, secure, and affordable boys hostel.',
 };
 
 export default function RootLayout({

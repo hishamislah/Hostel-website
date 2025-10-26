@@ -5,17 +5,17 @@ export default function HowItWorksPage() {
     {
       icon: <Search className="h-10 w-10 text-primary" />,
       title: "Search & Discover",
-      description: "Browse through hundreds of residences in your city. Use our advanced filters to find the perfect one that fits your needs, budget, and preferences.",
+      description: "Browse through rooms and facilities in our Kottayam hostel. Use our filters to find the perfect one that fits your needs and budget.",
     },
     {
       icon: <Home className="h-10 w-10 text-primary" />,
       title: "Schedule a Visit",
-      description: "Liked a property? Schedule a visit at your convenience. Our team will give you a complete tour and answer all your questions.",
+      description: "Liked a room? Schedule a visit at your convenience. Our staff will give you a complete tour and answer all your questions.",
     },
     {
       icon: <CheckCircle className="h-10 w-10 text-primary" />,
       title: "Book & Move In",
-      description: "Complete the booking process online with our simple and secure payment system. Once done, pack your bags and get ready to move into your new home!",
+      description: "Complete the booking process online with our simple and secure payment system. Once done, pack your bags and get ready to move into your new room!",
     },
   ];
 
@@ -27,7 +27,7 @@ export default function HowItWorksPage() {
             How It Works
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
-            Finding your second home with Stanza React is as easy as 1-2-3.
+            Finding your room at Palace Boys Hostel is as easy as 1-2-3.
           </p>
         </div>
 

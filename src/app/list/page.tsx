@@ -14,27 +14,31 @@ export default function ListPage() {
   const [filteredProperties, setFilteredProperties] = useState<Property[]>([]);
 
   const cityId = searchParams.get('city');
-  const type = searchParams.get('type');
-  const cityName = useMemo(() => cities.find(c => c.id === cityId)?.name, [cities, cityId]);
+  const gender = searchParams.get('gender');
+  const cityName = useMemo(() => {
+    if (cityId) {
+      return cities.find(c => c.id === cityId)?.name;
+    }
+    return "Kottayam"; // Default to Kottayam
+  }, [cities, cityId]);
 
   useEffect(() => {
     if (!loading) {
-      let results = properties;
-      if (cityName) {
-        results = results.filter(p => p.cityName === cityName);
+      let results = properties.filter(p => p.cityName === 'Kottayam');
+      
+      if (gender) {
+        results = results.filter(p => p.genderName === gender);
       }
-      if (type) {
-        results = results.filter(p => p.propertyEntityType === type);
-      }
+      
       setFilteredProperties(results);
     }
-  }, [properties, cityName, type, loading]);
+  }, [properties, cityName, gender, loading]);
 
   return (
     <div className="container mx-auto px-4 py-8 sm:px-6 lg:px-8">
       <div className="mb-8">
         <h1 className="font-headline text-3xl font-bold">
-          {cityName ? `Residences in ${cityName}` : 'All Residences'}
+          {`Rooms in ${cityName}`}
         </h1>
         <p className="text-muted-foreground">
           {loading ? 'Searching...' : `${filteredProperties.length} results found`}

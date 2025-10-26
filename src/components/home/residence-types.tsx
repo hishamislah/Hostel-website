@@ -7,18 +7,6 @@ import { useApp } from '@/hooks/use-app';
 
 const types = [
   {
-    name: 'Co-ed',
-    icon: <Users className="h-8 w-8 text-primary" />,
-    description: 'Residences for all genders',
-    param: 'Unisex',
-  },
-  {
-    name: 'Girls-only',
-    icon: <User className="h-8 w-8 text-pink-500" />,
-    description: 'Dedicated spaces for women',
-    param: 'Female',
-  },
-  {
     name: 'Boys-only',
     icon: <UserCog className="h-8 w-8 text-blue-500" />,
     description: 'Exclusive stays for men',
@@ -31,18 +19,15 @@ export default function ResidenceTypes() {
   const { search } = useApp();
 
   const handleTypeSelect = (gender: string) => {
-    if (search.selectedCity) {
-      router.push(`/list?city=${search.selectedCity.id}&gender=${gender}`);
-    } else {
-      // If no city is selected, maybe prompt user to select one or default to a general list page
-      router.push(`/list?gender=${gender}`);
-    }
+    // Hardcode Kottayam as it is the only city
+    const kottayamCity = { id: '623de22b-232a-4a25-8608-f2b7f0842004', name: 'Kottayam' };
+    router.push(`/list?city=${kottayamCity.id}&gender=${gender}`);
   };
 
   return (
     <section className="w-full bg-background py-12 md:py-16">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 justify-center md:grid-cols-1 max-w-sm mx-auto">
           {types.map((type) => (
             <Card
               key={type.name}

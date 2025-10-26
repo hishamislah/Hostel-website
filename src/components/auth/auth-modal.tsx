@@ -19,7 +19,7 @@ export default function AuthModal() {
     <Dialog open={isAuthModalOpen} onOpenChange={setAuthModalOpen}>
       <DialogContent className="sm:max-w-[425px]">
         <DialogHeader>
-          <DialogTitle className="font-headline text-2xl text-center">Welcome to Stanza React</DialogTitle>
+          <DialogTitle className="font-headline text-2xl text-center">Welcome to Palace Boys Hostel</DialogTitle>
           <DialogDescription className="text-center">
             {activeTab === 'login' ? 'Log in to continue.' : 'Create an account to get started.'}
           </DialogDescription>

@@ -24,12 +24,12 @@ export default function Header() {
         <div className="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
           <Link href="/" className="flex items-center gap-2">
             <Home className="h-8 w-8 text-primary" />
-            <span className="text-xl font-bold font-headline text-primary">Stanza React</span>
+            <span className="text-xl font-bold font-headline text-primary">Palace Boys Hostel</span>
           </Link>
 
           <nav className="hidden items-center gap-6 md:flex">
             <Link href="/list" className="text-sm font-medium text-foreground/80 transition-colors hover:text-foreground">
-              Residences
+              Rooms
             </Link>
             <Link href="/how-it-works" className="text-sm font-medium text-foreground/80 transition-colors hover:text-foreground">
               How it Works
