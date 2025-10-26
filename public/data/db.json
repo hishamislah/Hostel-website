@@ -1,0 +1,113 @@
+
+{
+  "data": {
+    "all_cities": [
+      {
+        "name": "Bengaluru",
+        "id": "bengaluru"
+      },
+      {
+        "name": "Chennai",
+        "id": "chennai"
+      },
+      {
+        "name": "Coimbatore",
+        "id": "coimbatore"
+      },
+      {
+        "name": "Delhi",
+        "id": "delhi"
+      },
+      {
+        "name": "Mumbai",
+        "id": "mumbai"
+      }
+    ],
+    "properties": [
+      {
+        "residenceId": "101",
+        "name": "Kingston House",
+        "seoTitle": "Kingston House - Premium Co-living in Bengaluru",
+        "seoDescription": "Experience the best of co-living at Kingston House, located in the heart of Koramangala.",
+        "cityName": "Bengaluru",
+        "micromarketName": "Koramangala",
+        "addressResponseDTO": { "displayAddress": "123, 5th Block, Koramangala, Bengaluru" },
+        "propertyEntityType": "COLIVING",
+        "startingPrice": 15000,
+        "genderName": "Unisex",
+        "latitude": 12.935192,
+        "longitude": 77.624481,
+        "images": [{ "imageUrl": "https://picsum.photos/seed/prop1/800/600" }],
+        "residenceOccupancies": [
+          { "occupancyName": "Single Sharing", "startingPrice": 25000, "soldOut": false },
+          { "occupancyName": "Twin Sharing", "startingPrice": 15000, "soldOut": false }
+        ],
+        "features": [{ "name": "AC", "enabled": true }, { "name": "Balcony", "enabled": true }],
+        "facilities": [{ "name": "WiFi" }, { "name": "Housekeeping" }]
+      },
+      {
+        "residenceId": "102",
+        "name": "Victoria House",
+        "seoTitle": "Victoria House - Student Housing in Bengaluru",
+        "seoDescription": "Affordable and comfortable student housing near major universities.",
+        "cityName": "Bengaluru",
+        "micromarketName": "Electronic City",
+        "addressResponseDTO": { "displayAddress": "456, Phase 1, Electronic City, Bengaluru" },
+        "propertyEntityType": "HOUSING",
+        "startingPrice": 8000,
+        "genderName": "Female",
+        "latitude": 12.8452,
+        "longitude": 77.6602,
+        "images": [{ "imageUrl": "https://picsum.photos/seed/prop2/800/600" }],
+        "residenceOccupancies": [
+          { "occupancyName": "Twin Sharing", "startingPrice": 10000, "soldOut": false },
+          { "occupancyName": "Triple Sharing", "startingPrice": 8000, "soldOut": false }
+        ],
+        "features": [{ "name": "Cooler", "enabled": true }, { "name": "Cupboard", "enabled": true }],
+        "facilities": [{ "name": "Laundry" }, { "name": "Security" }]
+      },
+      {
+        "residenceId": "201",
+        "name": "Marine Apartments",
+        "seoTitle": "Marine Apartments - Sea-facing Apartments in Mumbai",
+        "seoDescription": "Luxurious apartments with stunning sea views in Bandra.",
+        "cityName": "Mumbai",
+        "micromarketName": "Bandra",
+        "addressResponseDTO": { "displayAddress": "789, Carter Road, Bandra West, Mumbai" },
+        "propertyEntityType": "APARTMENT",
+        "startingPrice": 50000,
+        "genderName": "Unisex",
+        "latitude": 19.0633,
+        "longitude": 72.8256,
+        "images": [{ "imageUrl": "https://picsum.photos/seed/prop3/800/600" }],
+        "residenceOccupancies": [
+          { "occupancyName": "1 BHK", "startingPrice": 50000, "soldOut": false },
+          { "occupancyName": "2 BHK", "startingPrice": 80000, "soldOut": true }
+        ],
+        "features": [{ "name": "AC", "enabled": true }, { "name": "Attached Washroom", "enabled": true }],
+        "facilities": [{ "name": "Gym" }, { "name": "Swimming Pool" }]
+      },
+      {
+        "residenceId": "202",
+        "name": "Andheri Suites",
+        "seoTitle": "Andheri Suites - Co-living for Professionals in Mumbai",
+        "seoDescription": "Modern co-living space designed for working professionals in Andheri.",
+        "cityName": "Mumbai",
+        "micromarketName": "Andheri",
+        "addressResponseDTO": { "displayAddress": "101, Link Road, Andheri West, Mumbai" },
+        "propertyEntityType": "COLIVING",
+        "startingPrice": 18000,
+        "genderName": "Male",
+        "latitude": 19.1197,
+        "longitude": 72.8464,
+        "images": [{ "imageUrl": "https://picsum.photos/seed/prop4/800/600" }],
+        "residenceOccupancies": [
+          { "occupancyName": "Single Sharing", "startingPrice": 30000, "soldOut": false },
+          { "occupancyName": "Twin Sharing", "startingPrice": 18000, "soldOut": false }
+        ],
+        "features": [{ "name": "AC", "enabled": true }, { "name": "Window", "enabled": true }],
+        "facilities": [{ "name": "WiFi" }, { "name": "Common Kitchen" }]
+      }
+    ]
+  }
+}

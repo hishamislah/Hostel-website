@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Modern co-living space with students",
+      "imageUrl": "https://images.unsplash.com/photo-1554995207-c18c203602cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaXZpbmclMjByb29tfGVufDB8fHx8MTc2MTQ3MDY1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "living room"
+    },
+    {
+      "id": "hero-2",
+      "description": "Bright and airy student dormitory room",
+      "imageUrl": "https://images.unsplash.com/photo-1540518614846-7eded433c457?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiZWRyb29tfGVufDB8fHx8MTc2MTM4OTUwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bedroom"
+    },
+    {
+      "id": "hero-3",
+      "description": "Students studying in a common area",
+      "imageUrl": "https://images.unsplash.com/photo-1543269865-cbf427effbad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHVkeSUyMGdyb3VwfGVufDB8fHx8MTc2MTQxMTUyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "study group"
+    },
+    {
+      "id": "prop-1",
+      "description": "Exterior of a modern apartment building",
+      "imageUrl": "https://images.unsplash.com/photo-1676065701219-3c0c64a4eba5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcGFydG1lbnQlMjBleHRlcmlvcnxlbnwwfHx8fDE3NjE0MzE0NTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apartment exterior"
+    },
+    {
+      "id": "prop-2",
+      "description": "Cozy single room in a student hostel",
+      "imageUrl": "https://images.unsplash.com/photo-1549881567-c622c1080d78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxob3N0ZWwlMjByb29tfGVufDB8fHx8MTc2MTM5MDk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hostel room"
+    },
+    {
+      "id": "prop-3",
+      "description": "Shared kitchen in a co-living apartment",
+      "imageUrl": "https://images.unsplash.com/photo-1758523421735-319d8d86c198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaGFyZWQlMjBraXRjaGVufGVufDB8fHx8MTc2MTQ5OTg1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shared kitchen"
+    },
+    {
+      "id": "prop-4",
+      "description": "View of a city from a balcony",
+      "imageUrl": "https://images.unsplash.com/photo-1523731407965-2430cd12f5e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaXR5JTIwdmlld3xlbnwwfHx8fDE3NjE0MDQ5MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city view"
+    },
+    {
+      "id": "prop-5",
+      "description": "Living area of a shared apartment",
+      "imageUrl": "https://images.unsplash.com/photo-1723555605110-898cd7799a88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaXZpbmclMjBhcmVhfGVufDB8fHx8MTc2MTM4OTUwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "living area"
+    },
+    {
+      "id": "prop-6",
+      "description": "Modern student accommodation building",
+      "imageUrl": "https://images.unsplash.com/photo-1494145904049-0dca59b4bbad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxidWlsZGluZ3xlbnwwfHx8fDE3NjE0OTk4NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "building"
+    },
+    {
+      "id": "feature-1",
+      "description": "A well-equipped common area in a residence",
+      "imageUrl": "https://images.unsplash.com/photo-1613891186868-eebda780cc8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21tb24lMjBhcmVhfGVufDB8fHx8MTc2MTQ3NTIxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "common area"
+    },
+    {
+      "id": "feature-2",
+      "description": "Students having fun in a recreation room",
+      "imageUrl": "https://images.unsplash.com/photo-1670960612763-1b05cb98c39b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZWNyZWF0aW9uJTIwcm9vbXxlbnwwfHx8fDE3NjE0OTk4NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "recreation room"
+    },
+    {
+      "id": "feature-3",
+      "description": "A person working out in a gym",
+      "imageUrl": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxneW0lMjB3b3Jrb3V0fGVufDB8fHx8MTc2MTQ0OTc5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gym workout"
+    }
+  ]
 }
