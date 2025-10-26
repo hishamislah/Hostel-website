@@ -40,15 +40,17 @@ export default function Hero() {
       <div className="absolute inset-0 bg-black/40" />
 
       {/* Content */}
-      <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white px-4">
-        <h1 className="font-headline text-4xl font-bold leading-tight tracking-tighter md:text-6xl">
-          Your Ideal Stay in Kottayam Awaits
-        </h1>
-        <p className="mt-4 max-w-2xl text-lg text-white/90">
-          Comfortable and affordable living for students and professionals.
-        </p>
-        <div className="mt-8 w-full max-w-lg">
-          <SearchBox />
+      <div className="relative z-10 flex h-full flex-col items-start justify-center text-left text-white p-4 md:p-8 lg:p-16">
+        <div className="max-w-xl">
+            <h1 className="font-headline text-4xl font-bold leading-tight tracking-tighter md:text-6xl">
+            Your Ideal Stay in Kottayam Awaits
+            </h1>
+            <p className="mt-4 max-w-2xl text-lg text-white/90">
+            Comfortable and affordable living for students and professionals.
+            </p>
+            <div className="mt-8 w-full">
+            <SearchBox />
+            </div>
         </div>
       </div>
     </div>
