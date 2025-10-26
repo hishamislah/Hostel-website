@@ -21,7 +21,7 @@ const WhatsappIcon = () => (
 
 export default function WhatsappButton() {
   // TODO: Replace with your actual WhatsApp number
-  const whatsappNumber = "1234567890";
+  const whatsappNumber = "919544023493";
   const whatsappLink = `https://wa.me/${whatsappNumber}`;
 
   return (

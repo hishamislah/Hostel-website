@@ -71,6 +71,24 @@
       "description": "A person working out in a gym",
       "imageUrl": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxneW0lMjB3b3Jrb3V0fGVufDB8fHx8MTc2MTQ0OTc5NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "gym workout"
+    },
+    {
+      "id": "common-area-1",
+      "description": "Ping pong table in a recreation room",
+      "imageUrl": "https://images.unsplash.com/photo-1676827613262-5fba25cee5fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwaW5nJTIwcG9uZ3xlbnwwfHx8fDE3NjE0MzU1MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ping pong"
+    },
+    {
+      "id": "common-area-2",
+      "description": "Stylish common area with a TV",
+      "imageUrl": "https://images.unsplash.com/photo-1613904819171-375a5e09a08c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb21tb24lMjBhcmVhfGVufDB8fHx8MTc2MTQ3NTIxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "common area"
+    },
+    {
+      "id": "common-area-3",
+      "description": "Treadmill in a fitness area",
+      "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmaXRuZXNzfGVufDB8fHx8MTc2MTUwMDU1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness"
     }
   ]
 }
