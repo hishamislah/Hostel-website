@@ -1,7 +1,7 @@
 "use client";
 
 import Link from 'next/link';
-import { Home, LogIn, LogOut, User as UserIcon } from 'lucide-react';
+import { Home, LogIn, LogOut } from 'lucide-react';
 import { useApp } from '@/hooks/use-app';
 import { Button } from '@/components/ui/button';
 import {
@@ -31,8 +31,14 @@ export default function Header() {
             <Link href="/list" className="text-sm font-medium text-foreground/80 transition-colors hover:text-foreground">
               Residences
             </Link>
-            <Link href="/wishlist" className="text-sm font-medium text-foreground/80 transition-colors hover:text-foreground">
-              Wishlist
+            <Link href="/how-it-works" className="text-sm font-medium text-foreground/80 transition-colors hover:text-foreground">
+              How it Works
+            </Link>
+             <Link href="#" className="text-sm font-medium text-foreground/80 transition-colors hover:text-foreground">
+              About Us
+            </Link>
+             <Link href="#" className="text-sm font-medium text-foreground/80 transition-colors hover:text-foreground">
+              Contact Us
             </Link>
           </nav>
 

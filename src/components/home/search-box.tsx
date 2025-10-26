@@ -49,7 +49,7 @@ export default function SearchBox() {
 
   return (
     <div className="rounded-lg bg-card p-4 shadow-lg border">
-        <p className="text-sm font-medium mb-2">Find in and around...</p>
+        <p className="text-sm font-medium mb-2 text-foreground">Find residences close to your college or workspace</p>
       <div className="flex flex-col gap-4 md:flex-row md:items-center">
         <div className="relative w-full">
           <Popover open={isPopoverOpen} onOpenChange={setIsPopoverOpen}>

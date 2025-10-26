@@ -14,6 +14,7 @@ export default function Footer() {
             <h4 className="font-semibold">Quick Links</h4>
             <ul className="mt-2 space-y-1">
               <li><Link href="/list" className="text-sm hover:underline">Residences</Link></li>
+              <li><Link href="/how-it-works" className="text-sm hover:underline">How it Works</Link></li>
               <li><Link href="/wishlist" className="text-sm hover:underline">Wishlist</Link></li>
             </ul>
           </div>
@@ -21,8 +22,9 @@ export default function Footer() {
             <h4 className="font-semibold">Company</h4>
             <ul className="mt-2 space-y-1">
               <li><a href="#" className="text-sm hover:underline">About Us</a></li>
-              <li><a href="#" className="text-sm hover:underline">Careers</a></li>
               <li><a href="#" className="text-sm hover:underline">Contact Us</a></li>
+              <li><a href="#" className="text-sm hover:underline">FAQs</a></li>
+              <li><a href="#" className="text-sm hover:underline">Privacy Policy</a></li>
             </ul>
           </div>
           <div>

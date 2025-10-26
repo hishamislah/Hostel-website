@@ -42,7 +42,7 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white px-4">
         <h1 className="font-headline text-4xl font-bold leading-tight tracking-tighter md:text-6xl">
-          You've got 99 problems, but brokerage ain't one.
+          Life at a professionally managed accommodation awaits you
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-white/90">
           Move in without having to pay a fortune.
